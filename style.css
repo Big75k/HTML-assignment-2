@@ -1,0 +1,316 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-block: border-box; 
+}
+
+.container  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 60px);
+}
+
+.signup-box {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+    width: 380px;
+    text-align: center;
+}
+
+.signup-box img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: -20px;
+    justify-items: center;
+}
+.signup-box h2 {
+    color: black;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bolder;
+}
+
+.signup-box p {
+    color: black;
+    text-align: center;
+    margin-bottom: 15px;
+    margin-top: -14px;
+}
+
+input {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.dob-group, .gender-group {
+    margin: 12px 0;
+    text-align: left;
+}
+
+.dob-selects {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.dob-selects select {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.gender-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.gender-options label {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+.gender-options input {
+    margin-right: 6px;
+}
+
+.signup-box .btn-wrapper {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.signup-box button {
+    background: #42b72a;
+    color: white;
+    padding: 5px 25px;
+    font-size: 15px;
+    font-weight: bold;
+    border: 2px solid #36a420;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.signup-box button:hover {
+    background: #36a420;
+}
+
+.signup-box .login-link {
+    text-align: center;
+    margin-top: 0px;
+}
+
+.signup-box .login-link a {
+    text-decoration: none;
+    color: #1888f9;
+    font-weight: bold;
+}
+
+.signup-box .login-link a:hover {
+    text-decoration: underline;
+}
+
+.note p{
+    font-size: 15px;
+    color: #777;
+    text-align: left;
+    margin-top: 15px;
+}
+
+
+.login-box{
+    background: white;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+    width: 360px;
+    text-align: center;
+}
+
+.login-box img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.login-box h2 {
+    color: #1877f2;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-wrapper {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.btn-wrapper button {
+    background: #1877f2;
+    color: white;
+    padding: 12px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #0d65d9;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.btn-wrapper button:hover {
+    background: #0d65d9;
+}
+
+.forget-link{
+    text-align: center;
+    margin-top: 30px;
+}
+
+.forgot-link a {
+    text-decoration: underline;
+    color: #1877f2;
+    font-size: 14px;
+}
+
+.forget-link a:hover {
+    text-decoration: underline;
+}
+
+.divider {
+    margin: 20px 0;
+    border-top: 1px solid #ddd;
+}
+
+.create-account {
+    text-align: center;
+}
+
+.create-account button {
+    background: #42b72a;
+    border: 2px solid #36a420;
+    padding: 12px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.create-account button:hover {
+    background: #36a420;
+}
+
+.signin-box {
+    background: white;
+    padding: 10px 40px 0px 0px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.2);
+    width: 380px;
+    text-align: center;
+}
+
+
+.signin-box img {
+    width: 150px;
+    margin-bottom: -10px;
+    justify-items: center;
+}
+
+.topbar {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    height: calc(100vh - 60px);
+    margin-left: 20px;
+    width: 1200px;
+}
+
+/* === Medium screens (tablets) === */
+@media (max-width: 1023px) {
+    .signup-box,
+    .login-box,
+    .signin-box {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .topbar {
+        width: 100%;
+        margin-left: 0;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+}
+
+/* === Small screens (phones) === */
+@media (max-width: 767px) {
+    .signup-box,
+    .login-box,
+    .signin-box {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .btn-wrapper button,
+    .create-account button {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    input,
+    .login-box input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .signup-box h2,
+    .login-box h2 {
+        font-size: 20px;
+    }
+
+    .gender-options label {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .signup-box img,
+    .signin-box img {
+        width: 100px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin-left: 0;
+        padding: 10px;
+    }
+}
